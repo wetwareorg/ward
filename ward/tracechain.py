@@ -431,7 +431,7 @@ def anchor_payload(trace: dict) -> dict:
     wallet, no funds here — a caller plugs in its own anchor sink (EVM contract, Rekor, OCI tag).
 
     Recommended target: the GHCR OCI traces registry already wired in ward
-    (ghcr.io/wetware-hq/traces), tagged by the ward commit SHA — a public, immutable, dated anchor
+    (ghcr.io/wetwareorg/traces), tagged by the ward commit SHA — a public, immutable, dated anchor
     with no new infrastructure. For a true Web3 anchor, write ``root_bytes32`` to a minimal
     append-only EVM contract (one ``bytes32`` event per fleet run); a Sigstore Rekor entry is the
     third-party-witness alternative."""

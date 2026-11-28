@@ -92,7 +92,7 @@ python3 -m ward.tracechain verify TRACE --no-salt   # chain+roots+proofs+signatu
 live transaction are performed; a caller plugs in its own sink.
 
 Recommended target: the GHCR OCI traces registry already wired in ward
-(`ghcr.io/wetware-hq/traces`, tagged by ward commit SHA) — a public, immutable, dated anchor with no
+(`ghcr.io/wetwareorg/traces`, tagged by ward commit SHA) — a public, immutable, dated anchor with no
 new infrastructure. For a true Web3 anchor, write `root_bytes32` to a minimal append-only EVM
 contract (one `bytes32` per fleet run). A Sigstore Rekor entry is the third-party-witness alternative.
 
