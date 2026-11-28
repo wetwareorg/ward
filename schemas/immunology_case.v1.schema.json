@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/wetware-hq/bindi/schemas/immunology_case.v1.schema.json",
+  "$id": "https://github.com/wetwareorg/bindi/schemas/immunology_case.v1.schema.json",
   "title": "bindi.immunology_case.v1",
   "description": "A synthetic clinical-immunology patient case record. The clinical half (physician) fills it; bindi reads the target from it instead of a fixture. Synthetic patients only (SYNTH- ids). A record is a design target only when signature.signed is true; an unsigned record is a PLACEHOLDER and the design hold stays in force.",
   "type": "object",

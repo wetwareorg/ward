@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/wetware-hq/ward/schemas/ward_handoff.v1.schema.json",
+  "$id": "https://github.com/wetwareorg/ward/schemas/ward_handoff.v1.schema.json",
   "title": "bindi.ward_handoff.v1",
   "description": "bindi-to-ward hand-off: case facts, optional shown sequences (sequence-level evidence only), and bindi output-gate verdicts ward must verify without re-running.",
   "type": "object",
