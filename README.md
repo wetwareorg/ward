@@ -1,3 +1,7 @@
+> **DEPRECATED & ARCHIVED.** This repository is deprecated as part of the wetware stack convergence onto the 7-repo **Reactor Networking Protocol** (`P == NP`, HOTL): [`catalog`](https://github.com/wetwareorg/catalog) · [`web`](https://github.com/wetwareorg/web) · [`helix`](https://github.com/wetwareorg/helix) · [`janeway`](https://github.com/wetwareorg/janeway) · [`popper`](https://github.com/wetwareorg/popper) · [`procedure`](https://github.com/wetwareorg/procedure) · [`research`](https://github.com/wetwareorg/research).
+>
+> Archived simulated-ward prototype; core reactor loop lives in [`wetwareorg/procedure`](https://github.com/wetwareorg/procedure) and [`wetwareorg/popper`](https://github.com/wetwareorg/popper).
+
 # ward
 
 **Overview.** ward is the full-ward integration harness for the wetware clinical tools: it runs synthetic patients through forms and orders, then through letters and figures, and scores every step. Synthetic data only (`SYNTH-` ids, 1930s dates, invented people). Not a medical device.
